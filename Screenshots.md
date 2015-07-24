@@ -24,6 +24,10 @@ GTK
 
 ![GTK](https://github.com/Qualtagh/JBroTable/blob/master/github/gtk2.png)
 
+Aqua
+
+![Aqua](https://github.com/Qualtagh/JBroTable/blob/master/github/aqua.png)
+
 Motif
 
 ![Motif](https://github.com/Qualtagh/JBroTable/blob/master/github/motif.png)
