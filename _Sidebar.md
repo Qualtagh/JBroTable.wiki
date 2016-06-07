@@ -1,5 +1,5 @@
 - [[Wiki contents|Home]]
-- [[Tutorial]]
+- [[Tutorials]]
  - [[Quick start]]
  - [[Custom renderer]]
  - [[Span cells]]
