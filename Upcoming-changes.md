@@ -1,5 +1,9 @@
+Version 1.0.3:
+- Custom header cells renderer support.
+
 Version 1.0.2:
 - Setting default grid color distinguishable from background (for instance, grid lines color and background color are the same in Aqua L&F).
+- Etching of header cells on mouse dragging.
 
 Version 1.0.1:
 - Fixed Windows OS theme switch (classic/standard/high contrast).
