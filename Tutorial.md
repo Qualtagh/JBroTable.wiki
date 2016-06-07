@@ -1,0 +1,7 @@
+Tutorial contents:
+
+1. [[Quick start]]: how to add this library to your project and write a simple "Hello, World!" program.
+2. [[Custom renderer]]: how to customize table header cell renderer (this process differs from regular JTable approach).
+3. [[Span cells]]: how to merge cells in the table body.
+
+Don't hesitate to write an [issue](https://github.com/Qualtagh/JBroTable/issues) if some aspects should be covered more thoroughly.
