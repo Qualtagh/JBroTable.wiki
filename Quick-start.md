@@ -1,6 +1,6 @@
 Download the [latest release](https://github.com/Qualtagh/JBroTable/releases) and add the JBroTable-vX.Y.Z.jar to your classpath.
 
-First of all, create a columns model:
+First of all, create a column model:
 
 ```java
     IModelFieldGroup groups[] = new IModelFieldGroup[] {
