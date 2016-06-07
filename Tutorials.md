@@ -1,4 +1,4 @@
-Tutorial contents:
+Tutorials contents:
 
 1. [[Quick start]]: how to add this library to your project and write a simple "Hello, World!" program.
 2. [[Custom renderer]]: how to customize table header cell renderer (this process differs from regular JTable approach).
