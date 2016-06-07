@@ -1,5 +1,9 @@
-Tutorial
-
-1. Quick start.
-2. Custom renderer.
-3. Span cells.
+- [[Wiki contents|Home]]
+- [[Tutorial]]
+ - [[Quick start]]
+ - [[Custom renderer]]
+ - [[Span cells]]
+- [[Screenshots]]
+- [Animated demo](https://github.com/Qualtagh/JBroTable/blob/master/github/demo.gif)
+- [[Upcoming changes]]
+- [[Alternative solutions|Alternatives]]
