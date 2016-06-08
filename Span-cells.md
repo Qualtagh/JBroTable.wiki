@@ -88,4 +88,44 @@ table.setUI( new JBroTableUI()
   .withSpan( new ModelSpan( "FAMILY_ID", "LAST_NAME" ).withColumns( "LAST_NAME" ) ) );
 ```
 
+Now cells would be merged only when the `FAMILY_ID` value of their row matches.
+
 ![Last name merged by id](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/span-cells3.png)
+
+So, the first argument of the `ModelSpan` constructor is the identifier field. If the value of identifier field of current row equals to the value of identifier field of the next row then the cells of these rows would be merged.
+
+What is the second argument needed for? Try to replace it with `FIRST_NAME`:
+
+```java
+table.setUI( new JBroTableUI()
+  .withSpan( new ModelSpan( "FAMILY_ID", "FIRST_NAME" ).withColumns( "LAST_NAME" ) ) );
+```
+
+It defines what value should be shown in the merged cells:
+
+![Last name merged by id with first name caption](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/span-cells4.png)
+
+__Usually, second argument (merged cells caption) should have value that depends on the identifier__: the identifier itself or a literal description of the identifier. For instance, `LAST_NAME` strongly depends on `FAMILY_ID`. Two rows with the same `FAMILY_ID` would definitely have the same `LAST_NAME`. The opposite is not always true.
+
+This restriction isn't obligatory. You can see it in our example: `FIRST_NAME` doesn't depend on `FAMILY_ID`. Two rows with the same `FAMILY_ID` may have different `FIRST_NAME`s (`Jane` and `John Doe`). If this restriction is violated then the value of merged cell may differ depending on rows order. Try to sort our last example by `FIRST_NAME`. The value of merged cell `John` changes to `Jane` on sorting. Use this restriction to avoid ambiguity.
+
+At last, what do the arguments in method `withColumns` mean? Let's try this snippet:
+
+```java
+table.setUI( new JBroTableUI()
+  .withSpan( new ModelSpan( "FAMILY_ID", "LAST_NAME" ).withColumns( "LAST_NAME", "PHONE" ) ) );
+```
+
+And we get the following picture:
+
+![Last name and phone merged by id](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/span-cells5.png)
+
+This variable length argument (vararg) defines which columns should be merged according to this rule. So, we have merged cells of `LAST_NAME` and `PHONE` columns for the rows having the same `FAMILY_ID`. And the value of merged cells equals to the value of `LAST_NAME` column.
+
+Try to drag the `LAST_NAME` or `PHONE` column and move it to the left. A merged cell is now divided by `FIRST_NAME` column. And it isn't merged anymore (except the `Doe` rows).
+
+![Last name and phone merged by id and divided](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/span-cells6.png)
+
+Take the full source code of this tutorial [here](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialQuickStart.java).
+
+Consider viewing an [[advanced span cells]] tutorial also.
