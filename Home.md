@@ -1,6 +1,6 @@
 Welcome to the JBroTable wiki!
 
-[Animated demo](https://github.com/Qualtagh/JBroTable/blob/master/github/demo.gif) (2.5M)
+[[Animated demo]] (2.5M)
 
 [[Screenshots]] with different Look And Feels.
 
