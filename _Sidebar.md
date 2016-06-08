@@ -4,6 +4,7 @@
  - [[Custom renderer]]
  - [[Model properties]]
  - [[Span cells]]
+ - [[Advanced span cells]]
 - [[Screenshots]]
 - [[Animated demo]]
 - [[Upcoming changes]]
