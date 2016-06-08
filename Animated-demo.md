@@ -1,0 +1,1 @@
+![Animated demo](https://github.com/Qualtagh/JBroTable/blob/master/github/demo.gif)
