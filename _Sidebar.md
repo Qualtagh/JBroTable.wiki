@@ -4,6 +4,6 @@
  - [[Custom renderer]]
  - [[Span cells]]
 - [[Screenshots]]
-- [Animated demo](https://github.com/Qualtagh/JBroTable/blob/master/github/demo.gif)
+- [[Animated demo]]
 - [[Upcoming changes]]
 - [[Alternative solutions|Alternatives]]
