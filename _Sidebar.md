@@ -2,6 +2,7 @@
 - [[Tutorials]]
  - [[Quick start]]
  - [[Custom renderer]]
+ - [[Model properties]]
  - [[Span cells]]
 - [[Screenshots]]
 - [[Animated demo]]
