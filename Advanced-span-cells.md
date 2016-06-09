@@ -146,7 +146,19 @@ table.setRowSorter( new JBroPredefinedRowSorter( table )
 - Then by `DEPARTMENT`. Try to sort by `DEPARTMENT` by clicking on column. The order of sorting is kept if you sort then by other columns. That's what a regular `RowSorter` does.
 - And the last one is `USER_ID`. It makes department totals be the last rows inside a department.
 
-![Weird sorting](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/advanced-span-cells3.png)
+![Proper sorting](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/advanced-span-cells3.png)
+
+And the last thing: it's possible to make table cells look like header cells.
+
+```java
+.withSpan( new ModelSpan( "DEPARTMENT", "DEPARTMENT" )
+             .withColumns( "DEPARTMENT" )
+             .withDrawAsHeader( true ) )
+```
+
+Just set `drawAsHeader` property of a span to `true`.
+
+![Table body cells drawn as header cells](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/advanced-span-cells4.png)
 
 That's it!
 
