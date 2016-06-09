@@ -132,3 +132,22 @@ So, we have gained the desired result. Column rearrangement works as expected. A
 ![Weird sorting](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/advanced-span-cells2.png)
 
 Oh, gosh! Departments interchange often and totals rows are mixed. It's explainable from the rules point of view but may be weird for an end-user. The user may expect employees to be sorted among a department.
+
+How can we solve this? By using an obligatory sorting by `DEPARTMENT` column. If the user clicks another column to sort then the data would be sorted by `DEPARTMENT` first and then by user chosen column. A class `PredefinedRowSorter` allows to achieve this. Or `JBroPredefinedRowSorter` which is specific for JBroTable (`PredefinedRowSorter` can be used for regular JTables) and allows to set predefined sorting by column names.
+
+```java
+table.setRowSorter( new JBroPredefinedRowSorter( table )
+  .withPreColumnsByName( new SortKey( "TOTAL_ID", SortOrder.ASCENDING ),
+                         new SortKey( "DEPARTMENT", SortOrder.ASCENDING ),
+                         new SortKey( "USER_ID", SortOrder.ASCENDING ) ) );
+```
+
+- First, sort by `TOTAL_ID`. It makes common totals row always be the last.
+- Then by `DEPARTMENT`. Try to sort by `DEPARTMENT` by clicking on column. The order of sorting is kept if you sort then by other columns. That's what a regular `RowSorter` does.
+- And the last one is `USER_ID`. It makes department totals be the last rows inside a department.
+
+![Weird sorting](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/advanced-span-cells3.png)
+
+That's it!
+
+[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialAdvancedSpanCells.java) of this tutorial.
