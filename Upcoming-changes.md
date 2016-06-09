@@ -1,3 +1,6 @@
+Version 1.0.4:
+- Row sorter allowing to define columns that should precede user defined sorting.
+
 Version 1.0.3:
 - Custom header cells renderer support.
 
