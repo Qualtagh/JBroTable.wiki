@@ -1,4 +1,4 @@
-Download the [latest release](https://github.com/Qualtagh/JBroTable/releases) and add the JBroTable-vX.Y.Z.jar to your classpath.
+Download the [latest release](https://github.com/Qualtagh/JBroTable/releases/latest) and add the JBroTable-vX.Y.Z.jar to your classpath.
 
 First of all, create a column model:
 
@@ -67,6 +67,6 @@ frame.add( new JScrollPane( table ) );
 
 The result looks like this:
 
-![Result](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/quick-start.png)
+![Result](https://github.com/Qualtagh/JBroTable/blob/master/github/tutorials/quick-start.png)
 
 The whole source code of this tutorial can be found [here](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialQuickStart.java).
