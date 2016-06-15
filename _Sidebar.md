@@ -5,6 +5,7 @@
  - [[Model properties]]
  - [[Span cells]]
  - [[Advanced span cells]]
+ - [[Fixed columns]]
 - [[Screenshots]]
 - [[Animated demo]]
 - [[Upcoming changes]]
