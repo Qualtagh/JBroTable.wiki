@@ -1,3 +1,6 @@
+Version 1.0.5:
+- Ability to fix columns at the left side.
+
 Version 1.0.4:
 - Row sorter allowing to define columns that should precede user defined sorting.
 
