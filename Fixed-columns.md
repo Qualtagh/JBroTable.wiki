@@ -53,7 +53,7 @@ fixed.setSelectionForeground( fixed.getForeground() );
 
 Row height, row margin, vertical lines presence, selection model, model, data, row sorter and `fillsViewportHeight` property are updated automatically in fixed side when the main table changes.
 
-If you want a different row height or some other of these properties of left side to differ from the right side, you should invoke changing of the left side after the change of the right side.
+If you want to set a different row height, or if you want some other of these properties of left side to differ from the right side, you should invoke changing of the left side after changing the right side.
 
 The rest properties are not synchronized.
 
