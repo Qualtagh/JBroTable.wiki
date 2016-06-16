@@ -1,3 +1,7 @@
+Version 1.1:
+- Performance boost.
+- Deprecated method `setHeaderHeight` removed. Use `setRowHeight` in a table header instead.
+
 Version 1.0.5:
 - Ability to fix columns at the left side.
 
