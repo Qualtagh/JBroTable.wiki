@@ -1,3 +1,6 @@
+Version 1.1.1:
+- Further performance boost.
+
 Version 1.1:
 - Performance boost.
 - Deprecated method `setHeaderHeight` removed. Use `setRowHeight` in a table header instead.
