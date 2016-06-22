@@ -1,3 +1,6 @@
+Version 1.1.2-alpha:
+- Even more performance gain. Caching of rendered cells added. It may cause some rendering troubles, so it needs to be tested much before release. And the API of cache invalidation is questionable yet.
+
 Version 1.1.1:
 - Further performance boost.
 
