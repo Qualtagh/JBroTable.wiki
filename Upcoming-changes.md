@@ -24,3 +24,7 @@ Version 1.0.2:
 Version 1.0.1:
 - Fixed Windows OS theme switch (classic/standard/high contrast).
 - Row sorter support.
+
+Version 1.0:
+- Initial release: multiple header rows support.
+- Different Look & Feels generic support.
