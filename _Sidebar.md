@@ -6,6 +6,7 @@
  - [[Span cells]]
  - [[Advanced span cells]]
  - [[Fixed columns]]
+ - [[Rendered cells caching]]
 - [[Screenshots]]
 - [[Animated demo]]
 - [[Upcoming changes]]
