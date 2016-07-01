@@ -6,5 +6,6 @@ Tutorials contents:
 4. [[Span cells]]: how to merge cells in the table body.
 5. [[Advanced span cells]]: example of `totals` row.
 6. [[Fixed columns]]: example of fixing (docking, freezing) columns of a table at the left side. So, you'll be able to scroll the right side of the table while the left side remains untouched.
+7. [[Rendered cells caching]]: an overview of cells caching mechanism.
 
 Don't hesitate to write an [issue](https://github.com/Qualtagh/JBroTable/issues) if some aspects should be covered more thoroughly.
