@@ -1,3 +1,6 @@
+Version 1.1.2:
+- Alpha version bugs fixed. See [[rendered cells caching]] page if there caching causes rendering issues, or post [an issue](https://github.com/Qualtagh/JBroTable/issues) with [SSCCE](http://sscce.org/) included.
+
 Version 1.1.2-alpha:
 - Even more performance gain. Caching of rendered cells added. It may cause some rendering troubles, so it needs to be tested much before release. And the API of cache invalidation is questionable yet.
 
