@@ -1,3 +1,6 @@
+Version 1.1.3:
+- Methods `addColumn` and `removeColumn` added to `JBroTableModel` class.
+
 Version 1.1.2:
 - Alpha version bugs fixed. See [[rendered cells caching]] page if caching causes rendering issues, or post [an issue](https://github.com/Qualtagh/JBroTable/issues) with [SSCCE](http://sscce.org/) included.
 
