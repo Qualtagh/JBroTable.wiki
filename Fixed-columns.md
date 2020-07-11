@@ -57,4 +57,4 @@ If you want to set a different row height, or if you want some other of these pr
 
 The rest properties are not synchronized.
 
-[A full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/FixedColumns.java) of this example.
+[A full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/io/github/qualtagh/swing/table/tutorial/FixedColumns.java) of this example.
