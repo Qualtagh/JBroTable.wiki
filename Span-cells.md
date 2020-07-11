@@ -126,6 +126,6 @@ Try to drag the `LAST_NAME` or `PHONE` column and move it to the left. A merged 
 
 ![Last name and phone merged by id and divided](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/span-cells6.png)
 
-Take the full source code of this tutorial [here](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialSpanCells.java).
+Take the full source code of this tutorial [here](https://github.com/Qualtagh/JBroTable/blob/master/test/io/github/qualtagh/swing/table/tutorial/SpanCells.java).
 
 Consider viewing an [[advanced span cells]] tutorial also.
