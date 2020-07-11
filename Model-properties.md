@@ -44,4 +44,4 @@ To hide a column group, set `visible` property of all its children to `false`.
 
 Property `manageable` set to `false` denies dragging the column. Also, this column would split the header into two parts: left and right. User won't be able to move columns from the left part to the right one and vice versa.
 
-[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/io/github/qualtagh/swing/table/tutorial/HeaderRowspan.java).
+[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/io/github/qualtagh/swing/table/tutorial/ModelProperties.java).
