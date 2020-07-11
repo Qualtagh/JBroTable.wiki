@@ -78,4 +78,4 @@ Also, Windows L&F resets the `opaque` property of the cell components, so we nee
 
 ![Resulting table](https://github.com/Qualtagh/JBroTable/raw/master/github/tutorials/custom-renderer1.png)
 
-[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialCustomRenderer.java) of this tutorial.
+[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/io/github/qualtagh/swing/table/tutorial/CustomRenderer.java) of this tutorial.
