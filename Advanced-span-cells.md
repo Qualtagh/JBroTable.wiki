@@ -162,4 +162,4 @@ Just set `drawAsHeader` property of a span to `true`.
 
 That's it!
 
-[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialAdvancedSpanCells.java) of this tutorial.
+[Full source code](https://github.com/Qualtagh/JBroTable/blob/master/test/io/github/qualtagh/swing/table/tutorial/AdvancedSpanCells.java) of this tutorial.
