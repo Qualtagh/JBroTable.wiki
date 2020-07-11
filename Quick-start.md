@@ -69,4 +69,4 @@ The result looks like this:
 
 ![Result](https://github.com/Qualtagh/JBroTable/blob/master/github/tutorials/quick-start.png)
 
-The whole source code of this tutorial can be found [here](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/view/TutorialQuickStart.java).
+The whole source code of this tutorial can be found [here](https://github.com/Qualtagh/JBroTable/blob/master/test/org/quinto/swing/table/tutorial/QuickStart.java).
