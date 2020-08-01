@@ -1,3 +1,11 @@
+Version 2.0.1:
+- Fixed graphical artifact (issue: [cell disappears on dragging](https://github.com/Qualtagh/JBroTable/issues/8))
+
+Version 2.0:
+- Switched from Ant to Maven
+- Published at Maven Central
+- Package name was changed to `io.github.qualtagh.swing.table`
+
 Version 1.1.3:
 - Methods `addColumn` and `removeColumn` added to `JBroTableModel` class.
 
