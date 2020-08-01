@@ -1,4 +1,14 @@
-Download the [latest release](https://github.com/Qualtagh/JBroTable/releases/latest) and add the JBroTable-vX.Y.Z.jar to your classpath.
+If you use Ant, [download the latest release](https://github.com/Qualtagh/JBroTable/releases/latest) and add the JBroTable-vX.Y.Z.jar to your classpath.
+
+If you use Maven, add the following dependency to your pom.xml file:
+
+```xml
+<dependency>
+  <groupId>io.github.qualtagh.swing.table</groupId>
+  <artifactId>JBroTable</artifactId>
+  <version>2.0.1</version>
+</dependency>
+```
 
 First of all, create a column model:
 
